@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WiFi X</string>
+    <string name="scan">مسح الشبكات</string>
+    <string name="stop">إيقاف</string>
+    <string name="wps">WPS</string>
+</resources>
